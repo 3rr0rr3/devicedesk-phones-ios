@@ -2,7 +2,7 @@ name: Build SideStore IPA
 
 on:
   push:
-    branches: [main]
+    branches: [offline-phones]
   workflow_dispatch:
 
 permissions:
